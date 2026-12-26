@@ -878,14 +878,40 @@ var SKL={
   "Frontend":["React","Next.js","Tailwind CSS","ShadCN UI","DaisyUI","Framer Motion"],
   "Backend":["Node.js","Express","REST APIs","JWT","BetterAuth","Prisma"],
   "Databases":["PostgreSQL","MongoDB"],
-  "Tools":["Git","GitHub","Vercel","Render","Stripe","Cloudinary","ImgBB","Figma","VS Code"]
+  "Tools":["Git","GitHub","Vercel","Render","Stripe","Gemini AI","Cloudinary","ImgBB","Figma","VS Code"]
 };
 
 var P={
+  bechedaw:{
+    n:"Bechedaw",
+    badge:"Latest Project · Full-Stack Marketplace",
+    featured:true,
+    c:"linear-gradient(135deg,#0b7a6b,#064e44)",
+    s:"A community buy & sell marketplace for pre-owned goods with verified sellers, Stripe payments, and a Gemini AI assistant.",
+    f:[
+      "Advanced MongoDB search, category, price, condition & location filters with pagination",
+      "Role-based dashboards (Buyer, Seller, Admin) with aggregation analytics & moderation",
+      "Server-verified Stripe Checkout, refund requests, wishlist & Gemini AI shopping assistant"
+    ],
+    t:["Next.js","Express","MongoDB","BetterAuth","DaisyUI","Stripe","Gemini AI"],
+    d:"Bechedaw (বেচে দাও) is a full-stack community marketplace for buying and selling pre-owned goods. Buyers browse moderated listings and pay securely via Stripe Checkout, approved sellers manage listings and shipments, and admins oversee users, seller applications, categories, and refunds. Features a Next.js 15 App Router client and an Express + MongoDB REST API with a Gemini AI shopping assistant grounded on real inventory.",
+    live:"https://bechedaw-client-henna.vercel.app",
+    gh:"https://github.com/Minhaz-ify/bechedaw-client",
+    ghServer:"https://github.com/Minhaz-ify/bechedaw-server",
+    ch:[
+      "Verifying BetterAuth JWTs via JWKS on a separate Express API and checking database roles on every request",
+      "Preventing price tampering and duplicate payments with server-side Stripe verification and idempotent settlement",
+      "Grounding Gemini AI recommendations strictly on live MongoDB listings without hallucinating products"
+    ],
+    fu:[
+      "Real-time buyer-seller chat before pickup or delivery",
+      "Saved search alerts and price-drop notifications",
+      "Automated image moderation and multi-image gallery uploads"
+    ]
+  },
   wedplan:{
     n:"WedPlan",
-    badge:"Latest Project · Full-Stack SaaS",
-    featured:true,
+    badge:"Full-Stack SaaS",
     c:"linear-gradient(135deg,#be185d,#7c3aed)",
     s:"A role-based wedding planning platform for customers, vendors, and admins.",
     f:[
